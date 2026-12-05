@@ -3,6 +3,8 @@ name: Publish static site
 on:
   push:
     branches: [main]
+  repository_dispatch:
+    types: [source-updated]
   workflow_dispatch:
 
 permissions:
